@@ -1,0 +1,17 @@
+display 
+
+inline -> width of content 
+
+block -> 100% width 
+
+grouping tags  {div -> block , span -> inline}
+
+style= "key : value ; "
+# meta 
+# semantic tags 
+
+1- text {b p h1->h6 small big sub sup ....}
+2- list {ol _ ul _dl }
+3- image
+4-anchors {linkes}
+5- table
